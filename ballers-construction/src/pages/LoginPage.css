@@ -1,0 +1,265 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --primary: #1a3c5e;
+  --primary-dark: #0f2540;
+  --accent: #c9a84c;
+  --accent-light: #e8c97a;
+  --light: #f5f7fa;
+  --white: #ffffff;
+  --text: #2d3748;
+  --text-light: #718096;
+  --shadow: 0 20px 60px rgba(26, 60, 94, 0.25);
+}
+
+.login-body {
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2540 0%, #1a3c5e 50%, #2d6a9f 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.lc-container {
+  background: var(--white);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+  width: 920px;
+  max-width: 100%;
+  min-height: 580px;
+  transition: all 0.6s ease-in-out;
+}
+
+.lc-form-container {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  transition: all 0.6s ease-in-out;
+}
+
+.lc-form-container form {
+  background: var(--white);
+  display: flex;
+  flex-direction: column;
+  padding: 0 48px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+  animation: lcFadeIn 0.8s ease-in-out;
+}
+
+@keyframes lcFadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.lc-form-container form h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 4px;
+  letter-spacing: -0.5px;
+}
+
+.lc-form-container form span {
+  font-size: 12px;
+  color: var(--text-light);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.lc-form-container form input {
+  background: var(--light);
+  border: 2px solid transparent;
+  padding: 11px 16px;
+  margin: 6px 0;
+  width: 100%;
+  border-radius: 10px;
+  font-size: 14px;
+  font-family: "Poppins", sans-serif;
+  color: var(--text);
+  transition: all 0.3s ease;
+}
+
+.lc-form-container form input:focus {
+  outline: none;
+  background: #fff;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.15);
+}
+
+.lc-form-container form a {
+  color: var(--primary);
+  text-decoration: none;
+  margin: 6px 0;
+  font-size: 13px;
+  transition: color 0.3s ease;
+}
+
+.lc-form-container form a:hover { color: var(--accent); }
+
+.lc-form-container form button {
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 12px 40px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: all 0.3s ease;
+  font-family: "Poppins", sans-serif;
+  box-shadow: 0 4px 15px rgba(26, 60, 94, 0.3);
+}
+
+.lc-form-container form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(26, 60, 94, 0.4);
+  background: linear-gradient(135deg, #2d6a9f 0%, #1a3c5e 100%);
+}
+
+.lc-form-container form button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.lc-msg {
+  font-size: 12px;
+  margin-top: 8px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Social */
+.lc-social-container { margin: 12px 0; }
+
+.lc-social {
+  border: 2px solid #e8ecf0;
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 5px;
+  height: 38px;
+  width: 38px;
+  color: var(--primary);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.lc-social:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* Overlay */
+.lc-overlay-container {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+  transition: transform 0.6s ease-in-out;
+  z-index: 100;
+}
+
+.lc-overlay {
+  background: linear-gradient(135deg, #1a3c5e 0%, #0f2540 60%, #c9a84c 100%);
+  color: #fff;
+  position: relative;
+  left: -100%;
+  height: 100%;
+  width: 200%;
+  transform: translateX(0);
+  transition: transform 0.6s ease-in-out;
+}
+
+.lc-overlay-panel {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 50px;
+  top: 0;
+  height: 100%;
+  width: 50%;
+  transition: all 0.6s ease-in-out;
+}
+
+.lc-overlay-panel h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+.lc-overlay-panel p {
+  font-size: 14px;
+  margin-bottom: 28px;
+  max-width: 260px;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+.lc-ghost {
+  background: transparent !important;
+  border: 2px solid rgba(255,255,255,0.8) !important;
+  color: #fff !important;
+  border-radius: 50px !important;
+  padding: 10px 36px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  cursor: pointer !important;
+  letter-spacing: 1.5px !important;
+  transition: all 0.3s ease !important;
+}
+
+.lc-ghost:hover {
+  background: rgba(255,255,255,0.15) !important;
+  border-color: #fff !important;
+  transform: translateY(-2px) !important;
+}
+
+.lc-overlay-left  { transform: translateX(0); }
+.lc-overlay-right { right: 0; transform: translateX(0); }
+
+.lc-sign-in-container { left: 0; width: 50%; z-index: 2; }
+.lc-sign-up-container { left: 0; width: 50%; opacity: 0; z-index: 1; }
+
+.lc-container.right-panel-active .lc-sign-in-container {
+  transform: translateX(100%); opacity: 0; z-index: 1;
+}
+.lc-container.right-panel-active .lc-sign-up-container {
+  transform: translateX(100%); opacity: 1; z-index: 5;
+}
+.lc-container.right-panel-active .lc-overlay-container {
+  transform: translateX(-100%);
+}
+.lc-container.right-panel-active .lc-overlay {
+  transform: translateX(50%);
+}
+
+@media (max-width: 768px) {
+  .lc-container { width: 95%; min-height: auto; }
+  .lc-form-container form { padding: 30px 24px; }
+  .lc-overlay-container { display: none; }
+  .lc-sign-in-container, .lc-sign-up-container { width: 100%; position: relative; opacity: 1; transform: none !important; }
+}

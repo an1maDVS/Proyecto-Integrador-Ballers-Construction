@@ -1,0 +1,130 @@
+:root {
+  --primary: #1a3c5e;
+  --primary-dark: #0f2540;
+  --accent: #c9a84c;
+  --light: #f5f7fa;
+  --white: #ffffff;
+  --text: #2d3748;
+  --text-light: #718096;
+  --border: #e2e8f0;
+  --shadow-md: 0 8px 32px rgba(0,0,0,0.10);
+}
+
+.cot-root {
+  font-family: 'Poppins', sans-serif;
+  background: var(--light);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.cot-navbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 16px 80px;
+  background: var(--white);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  border-bottom: 3px solid var(--accent);
+}
+.cot-logo { display: flex; align-items: center; font-weight: 700; color: var(--primary); font-size: 17px; }
+.cot-logo img { width: 36px; margin-right: 10px; border-radius: 6px; }
+.cot-navbar nav a {
+  margin: 0 14px; text-decoration: none; color: var(--text);
+  font-weight: 500; font-size: 14px; transition: color 0.3s;
+}
+.cot-navbar nav a:hover { color: var(--primary); }
+
+/* Hero banner */
+.cot-hero-banner {
+  background: linear-gradient(135deg, #0f2540 0%, #1a3c5e 100%);
+  padding: 50px 80px;
+  text-align: center;
+}
+.cot-hero-banner h1 { color: #fff; font-size: 32px; font-weight: 700; margin-bottom: 10px; }
+.cot-hero-banner h1 span { color: var(--accent); }
+.cot-hero-banner p { color: rgba(255,255,255,0.75); font-size: 15px; }
+
+/* Section */
+.cot-section {
+  display: flex; justify-content: center; align-items: flex-start;
+  flex-grow: 1; padding: 50px 20px;
+  gap: 40px; flex-wrap: wrap;
+}
+
+.cot-form-box {
+  background: var(--white);
+  padding: 40px 44px;
+  border-radius: 16px;
+  width: 100%; max-width: 580px;
+  box-shadow: var(--shadow-md);
+  border-top: 4px solid var(--accent);
+}
+
+.cot-form-box h2 {
+  color: var(--primary); font-size: 24px; margin-bottom: 8px;
+  font-weight: 700; letter-spacing: -0.3px;
+}
+.cot-form-box > p { color: var(--text-light); margin-bottom: 28px; font-size: 14px; }
+
+.cot-form-group { margin-bottom: 20px; }
+.cot-form-group label {
+  font-weight: 600; display: block; margin-bottom: 7px;
+  color: var(--primary); font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px;
+}
+.cot-form-group input,
+.cot-form-group select,
+.cot-form-group textarea {
+  width: 100%; padding: 12px 14px;
+  border: 2px solid var(--border); border-radius: 10px;
+  font-size: 14px; font-family: 'Poppins', sans-serif;
+  color: var(--text); background: var(--light);
+  transition: all 0.3s;
+}
+.cot-form-group input:focus,
+.cot-form-group select:focus,
+.cot-form-group textarea:focus {
+  border-color: var(--accent); outline: none; background: #fff;
+  box-shadow: 0 0 0 3px rgba(201,168,76,0.15);
+}
+
+.cot-btn-primario {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: #fff; border: none; padding: 14px 22px; border-radius: 10px;
+  width: 100%; font-size: 15px; cursor: pointer; font-weight: 600;
+  font-family: 'Poppins', sans-serif; transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(26,60,94,0.3); letter-spacing: 0.5px;
+}
+.cot-btn-primario:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(26,60,94,0.4); }
+.cot-btn-primario:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
+
+/* Info lateral */
+.cot-info-lateral { width: 100%; max-width: 300px; padding-top: 10px; }
+.cot-info-lateral h3 { color: var(--primary); font-size: 18px; font-weight: 700; margin-bottom: 20px; }
+.cot-info-item {
+  display: flex; align-items: flex-start; gap: 14px; margin-bottom: 22px;
+  padding: 16px; background: var(--white); border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border-left: 4px solid var(--accent);
+}
+.cot-info-icon {
+  width: 40px; height: 40px; border-radius: 8px;
+  background: rgba(201,168,76,0.12); display: flex; align-items: center;
+  justify-content: center; color: var(--accent); font-size: 18px; flex-shrink: 0;
+}
+.cot-info-item strong { display: block; color: var(--primary); font-size: 14px; margin-bottom: 3px; }
+.cot-info-item span { font-size: 13px; color: var(--text-light); }
+
+/* Footer */
+.cot-footer {
+  background: var(--primary-dark); color: rgba(255,255,255,0.6);
+  text-align: center; padding: 20px; font-size: 13px;
+  border-top: 3px solid var(--accent); margin-top: auto;
+}
+
+@media(max-width: 768px) {
+  .cot-navbar { padding: 14px 20px; flex-wrap: wrap; gap: 10px; }
+  .cot-hero-banner { padding: 40px 20px; }
+  .cot-form-box { padding: 28px 20px; }
+  .cot-info-lateral { max-width: 100%; }
+}
